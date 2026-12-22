@@ -28,6 +28,30 @@ Aplicación web y de escritorio desarrollada en equipo, con cliente y servidor s
 
 [Demo online →](https://play-mon.vercel.app/) · [Frontend](https://github.com/2DAM-202526-PROJECTE/Projecte-Playmon) · [Backend](https://github.com/2DAM-202526-PROJECTE/ProjectePlaymon_Server)
 
+### Auditoría de sistemas y redes — MP14
+
+**Proyecto académico en equipo · ASIR, ciberseguridad**
+
+Proyecto en Python con módulos de reconocimiento, auditoría de servicios e interfaz gráfica. Trabajo colaborativo documentado en el historial de Git.
+
+[Repositorio original →](https://github.com/miquel227/MP14-Projecte)
+
+### Android Habits
+
+**Proyecto académico en equipo · Desarrollo móvil nativo**
+
+Aplicación Android desarrollada con Kotlin y Gradle para la gestión de hábitos.
+
+[Repositorio original →](https://github.com/miquel227/Projecte-Android_Habits)
+
+### VideosApp
+
+**Proyecto académico · Desarrollo web**
+
+Aplicación PHP con Laravel y Blade, gestión de contenidos mediante CRUD, permisos, pruebas y desarrollo por sprints.
+
+[Repositorio original →](https://github.com/miquel227/VideosAppMiquelDieguez) · [Versión responsive](https://github.com/miquel227/VideosApp)
+
 ### Otros repositorios
 
 | Proyecto | Tecnología principal |
@@ -41,7 +65,7 @@ Aplicación web y de escritorio desarrollada en equipo, con cliente y servidor s
 
 | Área | Conocimientos prácticos |
 | --- | --- |
-| Desarrollo | Python, Flask, Java, Git, SQL, MySQL, PostgreSQL |
+| Desarrollo | Python, Flask, Java, Kotlin, PHP, Laravel, Git, SQL, MySQL, PostgreSQL |
 | Sistemas | Windows, Windows Server, Active Directory, Linux, VMware, VirtualBox |
 | Redes | TCP/IP, DNS, DHCP, MikroTik, VPN, routing y switching |
 | Automatización | Bash, PowerShell, Batch, Docker Compose |
